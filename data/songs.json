@@ -1,0 +1,56 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "genre": "Hip Hop",
+    "durationSec": 326,
+    "createdAt": "2026-12-18T06:00:00.000Z",
+    "updatedAt": "2026-12-18T06:00:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "durationSec": 200,
+    "createdAt": "2026-12-18T06:00:00.000Z",
+    "updatedAt": "2026-12-18T06:00:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440003",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "durationSec": 233,
+    "createdAt": "2026-12-18T06:00:00.000Z",
+    "updatedAt": "2026-12-18T06:00:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440004",
+    "title": "Mockingbird",
+    "artist": "Eminem",
+    "genre": "Hip Hop",
+    "durationSec": 250,
+    "createdAt": "2026-12-18T06:00:00.000Z",
+    "updatedAt": "2026-12-18T06:00:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440005",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "durationSec": 204,
+    "createdAt": "2026-12-18T06:00:00.000Z",
+    "updatedAt": "2026-12-18T06:00:00.000Z"
+  },
+  {
+    "id": "781d821f-3dc5-42ec-96cd-0a2222e7db78",
+    "title": "Test Song",
+    "artist": "Test Artist",
+    "genre": "Pop",
+    "durationSec": 220,
+    "createdAt": "2026-12-18T07:10:30.342Z",
+    "updatedAt": "2026-12-18T07:10:30.342Z"
+  }
+]

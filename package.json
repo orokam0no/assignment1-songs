@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-songs",
+  "version": "1.0.0",
+  "description": "Songs REST API - Variant 7",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {}
+}
